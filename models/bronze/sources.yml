@@ -1,0 +1,16 @@
+version: 2
+
+sources:
+  - name: souce
+    database: dbt-learn-ct  
+    schema: souce  
+    tables:
+      - name: dim_customer
+      - name: dim_date
+      - name: dim_product
+      - name : fact_sales
+    
+
+  - name: stripe
+    tables:
+      - name: payments
